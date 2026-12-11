@@ -10,7 +10,6 @@ The code examples from my lessons on Arduino, ESP32 and sensors. Each folder is 
 4. Photoresistor
 5. Ultrasonic-HC-SR04
 
--
 
 ### Extra projects
 
@@ -25,3 +24,5 @@ The code examples from my lessons on Arduino, ESP32 and sensors. Each folder is 
 The pins stay the same across sketches whenever possible, so you can easily swap between them without rewiring.
 
 ## Author: [Veiston - Veikka Liukkonen](https://github.com/veiston)
+
+<img width="320" alt="OIP-906683464" src="https://github.com/user-attachments/assets/8e49710d-e186-4b86-9028-46ffb9eb0c27" />
