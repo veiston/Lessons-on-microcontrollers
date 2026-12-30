@@ -21,7 +21,7 @@ The code examples from my lessons on Arduino, ESP32 and sensors. Each folder is 
 
 ### Note
 
-The pins stay the same across sketches whenever possible, so you can easily swap between them without rewiring.
+The pins stay the same across sketches whenever possible, so you can swap between them without rewiring.
 
 ### Author 
 - [Veiston - Veikka Liukkonen](https://github.com/veiston)
