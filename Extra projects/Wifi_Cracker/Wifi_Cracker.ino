@@ -36,13 +36,13 @@ void loop() {
       generateRandStr(password_end, 5);
       break;
     case 1: password_end = "1234"; break;
-    case 2: password_end = "abc"; break;
-    case 3: password_end = "0000"; break;
-    case 4: password_end = "pass"; break;
-    case 5: password_end = "admin"; break;
-    case 6: password_end = "99"; break;
-    case 7: password_end = "qwerty"; break;
-    case 8: password_end = "letmein"; break;
+    case 2: password_end = "!"; break;
+    case 3: password_end = "123"; break;
+    case 4: password_end = "1"; break;
+    case 5: password_end = "123456"; break;
+    case 6: password_end = "2026"; break;
+    case 7: password_end = "2025"; break;
+    case 8: password_end = "2024"; break;
   }
 
   String password = String(password_start) + String(password_end);
